@@ -64,3 +64,11 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+
+Pokretanje aplikacije interno.
+
+& "C:\php8.2\php-8.2.29-nts-Win32-vs16-x64\php.exe" artisan serve
+ili
+& "C:\php8.2\php-8.2.29-nts-Win32-vs16-x64\php.exe" artisan serve --port=8001
+

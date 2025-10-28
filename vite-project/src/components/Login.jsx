@@ -47,8 +47,8 @@ const Login = () => {
 
       const data = await res.json();
 
-      // Sačuvaj user-a u localStorage
-      localStorage.setItem('user', JSON.stringify({ id: data.user.id, name: data.user.name, email: data.user.email }));
+      // Sacuvaj token
+      localStorage.setItem('auth_token', data.token);
 
       // Redirect na home
       navigate("/home");
